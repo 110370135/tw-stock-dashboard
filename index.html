@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>台股資訊儀表板</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Microsoft JhengHei", Arial, sans-serif;
+      background: #f4f6f8;
+      color: #1f2937;
+    }
+
+    header {
+      background: #1d4ed8;
+      color: white;
+      padding: 24px;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+    }
+
+    header p {
+      margin: 0;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 28px auto;
+      padding: 0 18px;
+    }
+
+    .status {
+      background: white;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .stock-no {
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    .price {
+      margin: 10px 0 4px;
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    .up {
+      color: #dc2626;
+    }
+
+    .down {
+      color: #16a34a;
+    }
+
+    footer {
+      text-align: center;
+      color: #6b7280;
+      padding: 24px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>台股資訊儀表板</h1>
+    <p>自用台股追蹤、技術指標與策略選股結果</p>
+  </header>
+
+  <main>
+    <section class="status">
+      <strong>目前狀態：</strong>
+      網站首頁已成功建立。下一步會接上台股資料與自動更新功能。
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>台積電 <span class="stock-no">2330</span></h2>
+        <div class="price">--</div>
+        <div>收盤價資料尚未載入</div>
+      </article>
+
+      <article class="card">
+        <h2>臻鼎-KY <span class="stock-no">4958</span></h2>
+        <div class="price">--</div>
+        <div>收盤價資料尚未載入</div>
+      </article>
+
+      <article class="card">
+        <h2>中興電 <span class="stock-no">1513</span></h2>
+        <div class="price">--</div>
+        <div>收盤價資料尚未載入</div>
+      </article>
+
+      <article class="card">
+        <h2>策略選股</h2>
+        <div class="price">--</div>
+        <div>尚未接上你的 Python 選股程式</div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    台股資訊儀表板 · GitHub Pages
+  </footer>
+</body>
+</html>
